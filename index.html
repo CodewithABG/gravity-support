@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gravity · Support</title>
+<style>
+  :root {
+    --bg: #0c0c0e; --card: #151517; --card2: #1c1c22; --line: #27272a;
+    --text: #f4f4f5; --text2: #a1a1a6; --muted: #71717a; --accent: #5a67d8;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", system-ui, sans-serif;
+    padding: 64px 24px 96px;
+  }
+  .wrap { max-width: 640px; margin: 0 auto; }
+  .badge {
+    width: 56px; height: 56px; border-radius: 16px;
+    background: linear-gradient(140deg, var(--accent), #4c56b8);
+    margin-bottom: 28px;
+  }
+  h1 { font-size: 34px; font-weight: 700; letter-spacing: -0.02em; margin: 0 0 8px; }
+  .tagline { color: var(--text2); font-size: 16px; margin: 0 0 48px; }
+  .card {
+    background: var(--card); border: 1px solid var(--line); border-radius: 16px;
+    padding: 24px; margin-bottom: 16px;
+  }
+  .card h2 { font-size: 18px; margin: 0 0 8px; }
+  .card p { color: var(--text2); font-size: 15px; line-height: 1.6; margin: 0 0 12px; }
+  a { color: var(--accent); text-decoration: none; font-weight: 600; }
+  a:hover { text-decoration: underline; }
+  footer { margin-top: 48px; color: var(--muted); font-size: 13px; }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="badge"></div>
+    <h1>Gravity Support</h1>
+    <p class="tagline">Every recurring cost, one living calendar.</p>
+
+    <div class="card">
+      <h2>Contact us</h2>
+      <p>Questions, feedback, or something not working right? Email us and we'll get back to you.</p>
+      <a href="mailto:workwithabg@gmail.com">workwithabg@gmail.com</a>
+    </div>
+
+    <div class="card">
+      <h2>Common questions</h2>
+      <p><strong>Where is my data stored?</strong> Locally on your device and synced through your own private iCloud account. We have no servers and never see your data.</p>
+      <p><strong>How do shared households work?</strong> Invite someone from the Households screen in Profile using the standard iOS share sheet. Everyone you invite can see and manage the same shared costs.</p>
+      <p><strong>Can I get reminders before a renewal?</strong> Yes — toggle "Remind me 2 days before" on any cost's detail screen.</p>
+    </div>
+
+    <div class="card">
+      <h2>Privacy</h2>
+      <p>Read our <a href="privacy.html">Privacy Policy</a> for details on what Gravity collects and how it's used.</p>
+    </div>
+
+    <footer>Gravity · workwithabg@gmail.com</footer>
+  </div>
+</body>
+</html>
